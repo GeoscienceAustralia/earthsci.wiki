@@ -7,6 +7,7 @@ This page provides a brief overview of the project, its structure, and how to ob
 - [Getting the source code](#gettingsource)
 - [Setting up in Eclipse](#setupeclipse)
 - [Running from Eclipse](#runeclipse)
+- [Building from Maven](#buildmaven)
 
 <a name="overview"/>
 ## Overview ##
@@ -24,6 +25,8 @@ The e4/RCP platform was chosen because it provides a number of desired features 
 - Powerful internationalization features
 - Powerful CSS-based styling features
 - In-built help and 'tips' mechanisms
+
+For developers unfamiliar with Eclipse development, take a look at the excellent tutorials maintained by Lars Vogel at [Vogella.com](http://www.vogella.com/eclipse.html).
 
 <a name="structure"/>
 ## Project structure ##
@@ -174,5 +177,27 @@ To resolve these, from the *Plugins* tab on the **Run Configurations** dialog, t
 
 If this still doesn't work, try manually selecting plugins to include.
 
+<a name="buildmaven"/>
 ## Building from Maven ##
-The `EarthSci RCP` project has been configured to use the [Apache Maven](http://apache.maven.org) build management system. It uses the [Eclipse Tycho plugin](http://www.eclipse.org/tycho/) to 
+The `EarthSci RCP` project has been configured to use the [Apache Maven](http://apache.maven.org) build management system. It uses the [Eclipse Tycho plugin](http://www.eclipse.org/tycho/) to use Eclipse and OSGi metadata during a Maven build. This allows you to build the plugins, features and products outside the Eclipse IDE, which is useful for CI builds etc.
+
+### Building the full product ###
+To build the entire product suite, simply navigate to the root folder and run:
+
+`>> mvn clean install` 
+
+This will trigger a full build of every plugin and feature, and will create deployable products for each target environment. These artifacts will be installed into your local maven repository.
+
+*Note*: It is recommended that a full build be conducted regularly to ensure that (a) the project still builds, and (b) that your local maven repository is regularly updated with changes. Always perform a full build before deploying a version of the application to production.
+
+### Building individual features / plugins ###
+
+Each individual plugin/feature project in the `EarthSci RCP` project contains a POM file that references `parent-pom.xml` located at the root level. 
+
+Each project can be built individually using 
+
+`>> mvn clean install` 
+
+(or similar) from within the project folder. 
+
+*Note*: Building individual projects may not pick up changes to other plugins etc. if they have not been installed into your local Maven repo. It is recommended that full builds be conducted regularly (see above).
