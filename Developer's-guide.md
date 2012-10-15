@@ -1,3 +1,6 @@
 This guide is intended for developers. It provides practical information on getting started with the project codebase, and details patterns to use for common development tasks.
 
-If you feel there is information missing, please feel free to update the documentation, raise an issue in the [issue register](https://github.com/ga-m3dv/ga-earthsci-rcp/issues), or contact the development team directly.
+If there is information missing that you would like to see, please feel free to update the documentation, raise an issue in the [issue register](https://github.com/ga-m3dv/ga-earthsci-rcp/issues), or contact the development team directly.
+
+## Contents ##
+- [[Getting started]]: A brief guide to the project structure, the development environment, and how to obtain and build the source code.
