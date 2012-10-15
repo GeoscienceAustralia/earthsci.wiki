@@ -129,6 +129,7 @@ This option is appropriate if you downloaded the source code as a zip archive or
 4. Choose the `ga-worldwind-rcp` directory as the root folder
 5. Select all of the projects
 6. Click "Finish"
+7. Repeat the above for each of the folders `plugins/`, `externals/`, `features/`.
 
 This should import all of the projects into Eclipse and make them available via the package explorer etc.
 
