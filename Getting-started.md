@@ -4,6 +4,7 @@ This page provides a brief overview of the project, its structure, and how to ob
 - [Overview](#overview)
 - [Development environment](#devenv)
 - [Getting the source code](#gettingsource)
+- [Setting up in Eclipse](#setupeclipse)
 
 <a name="overview"/>
 ## Overview ##
@@ -79,3 +80,43 @@ You should now have a fully functioning local clone of the `EarthSci RCP` projec
 This is the preferred option for developers who wish to contribute to the ongoing development of the `GA EarchSci RCP` project. This method is fully supported by Github, making it relatively simple.
 
 To fork the repository follow the instructions [here](http://help.github.com/fork-a-repo/). The URL of the project repository is `https://github.com/ga-m3dv/ga-worldwind-rcp`
+
+<a name="setupeclipse"/>
+## Setting up in Eclipse ##
+
+The source code for the `ga-worldwind-suite` is organised into a collection of Eclipse projects that can be easily imported. Eclipse can be downloaded [here](www.eclipse.org). Once you have obtained a copy of the source code, the following approaches can be used to setup the project within Eclipse.
+
+### Using Eclipse without Git integration ###
+This option is appropriate if you downloaded the source code as a zip archive or similar, or if you prefer to interact with Git through a command line or external client etc.
+
+1. Within Eclipse, goto `File -> Import...`
+2. Select "Import existing projects into workspace"
+3. Click "Next"
+4. Choose the `ga-worldwind-rcp` directory as the root folder
+5. Select all of the projects
+6. Click "Finish"
+
+This should import all of the projects into Eclipse and make them available via the package explorer etc.
+
+### Using Eclipse with Git integration (EGit) ###
+This option makes use of the EGit addon for Eclipse that provides tight integration with Git within the Eclipse environment. 
+
+1. Install EGit (if not already installed). EGit is available through the Eclipse marketplace or [here](http://www.eclipse.org/egit/).
+2. Within Eclipse, goto `Window -> Preferences -> Team -> Git -> Projects`
+3. Ensure that "Auto share projects located in a Git repository" is selected
+4. Import the `ga-earthsci-rcp` projects into Eclipse following the steps described above
+
+You should now be able to interact with the Git repository (commit, merge, pull etc.) from within the Eclipse environment.
+
+### Additional steps (Optional) ###
+Once the projects have been imported into Eclipse there are some optional steps you can perform.
+
+1. Setup working sets
+
+    Eclipse uses the notion of 'working sets' to group related projects. We recommend the following working sets:
+    * `ga-earthsci` - Contains the top-level project. Useful for editing the master POM and triggering product builds.
+    * `ga-earthsci-plugins` - Contains all of the plugin projects within the `plugins/` folder
+    * `ga-earthsci-features` - Contains all of the feature projects within the `features/` folder
+    * `ga-earthsci-externals` - Contains all of the projects within the `externals/` folder
+    
+    Of course, this is just one of many groupings which may make sense for your development workflows. Feel free to setup your Eclipse workspace in any way that makes sense to you.
