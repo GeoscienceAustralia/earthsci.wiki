@@ -2,6 +2,7 @@ This page provides a brief overview of the project, its structure, and how to ob
 
 ## Contents ##
 - [Overview](#overview)
+- [Project structure](#structure)
 - [Development environment](#devenv)
 - [Getting the source code](#gettingsource)
 - [Setting up in Eclipse](#setupeclipse)
@@ -22,6 +23,39 @@ The e4/RCP platform was chosen because it provides a number of desired features 
 - Powerful internationalization features
 - Powerful CSS-based styling features
 - In-built help and 'tips' mechanisms
+
+<a name="structure"/>
+## Project structure ##
+The overall project structure is as follows:
+
+    -- pom.xml				The master POM file. Will build all plugins, features and products.
+    |- parent-pom.xml		A common parent POM that should be referenced by all plugin POMs.
+    |- externals\			Contains all included third-party plugins (e.g. NASA World Wind)
+    |- plugins\				Contains all plugin projects developed as part of the platform. This includes test plugins.
+    |- features\			Contains all feature projects developed as part of the platform. This includes product features.
+    |- webstart\			Contains a utility project used to generate webstart JNLP definitions for 
+
+### Plugins ###
+
+<table>
+	<thead><tr><td><b>Plugin</b></td><td><b>Description</b></td></tr></thead>
+	<tbody>
+		<tr><td>au.gov.ga.earthsci.core</td><td>The core, non-UI components of the EarthSci platform</td></tr>
+		<tr><td>au.gov.ga.earthsci.core.tests</td><td>Tests for the core plugin</td></tr>
+		<tr><td>au.gov.ga.earthsci.application</td><td>The core UI components of the EarthSci platform</td></tr>
+		<tr><td>au.gov.ga.earthsci.notification.popup</td><td>A plugin that provides a popup notification receiver</td></tr>
+	</tbody>
+</table>
+
+### Features ###
+
+<table>
+	<thead><tr><td><b>Feature</b></td><td><b>Description</b></td></tr></thead>
+	<tbody>
+		<tr><td>au.gov.ga.earthsci.feature</td><td>The core feature of the EarthSci platform</td></tr>
+		<tr><td>au.gov.ga.earthsci.product</td><td>The product feature of the EarthSci platform</td></tr>
+	</tbody>
+</table>
 
 <a name="devenv"/>
 ## Development Environment ##
