@@ -4,3 +4,4 @@ If there is information missing that you would like to see, please feel free to 
 
 ## Contents ##
 - [[Getting started]]: A brief guide to the project structure, the development environment, and how to obtain and build the source code.
+- [[Logging]]: An overview of logging within the `EarthSci` platform.
