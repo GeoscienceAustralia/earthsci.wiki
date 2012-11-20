@@ -8,13 +8,16 @@ This section details some of the requirements around the catalogs mechanism. Not
 ### 1. Support for multiple data sources
 The catalog mechanism should provide the ability to access multiple disparate data sources of different types. These should be presented to the user in a coherent seamless manner.
 
+The following table enumerates some of the possible data for the catalog mechanism. Not all of these will be supported initially, but the design should be flexible enough to allow easy extension including contribution from plugins.
+
 <table>
 <thead>
-<tr style="font-weight: bold; background-color: #dddddd;">
-<td>Source</td><td>Priority</td><td>Description</td><td>Notes</td><td>Issue</td>
+<tr>
+<td><b>Source</b></td><td><b>Priority</b></td><td><b>Description</b></td><td><b>Notes</b></td><td><b>Issue</b></td>
 </tr>
 </thead>
 <tbody>
+
 <tr>
 <td>Legacy dataset.xml</td>
 <td>1</td>
@@ -24,6 +27,37 @@ The existing 3D Data Viewer uses a simple hierarchical XML file format to descri
 <td>Ideally a schema will be created for the legacy format to allow easy validation.</td>
 <td></td>
 </tr>
+
+<tr>
+<td>File System</td>
+<td>1</td>
+<td>
+Connect to a folder in a local file system and have the layer definition files (and other supported formats) in the folder hierarchy below that folder discovered and enumerated automatically.
+</td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td>OGC CSW</td>
+<td>2</td>
+<td>
+Connect to an existing CSW service and have the available layer hierarchy appear in the catalog tree.
+</td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td>OGC WMS/WFS/WCS</td>
+<td>1</td>
+<td>
+Connect to an existing WMS/WFS/WCS service and have available layers appear in the catalog tree.
+</td>
+<td></td>
+<td></td>
+</tr>
+
 </tbody>
 </table>
 
