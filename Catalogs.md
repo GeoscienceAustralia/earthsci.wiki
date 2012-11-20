@@ -78,6 +78,16 @@ Connect to a Geomodeller project and have it's contents appear in the catalog tr
 <td></td>
 </tr>
 
+<tr>
+<td>NetCDF and Common Data Model (CDM)</td>
+<td>2</td>
+<td>
+Connect to data readable by the Unidata NetCDF library
+</td>
+<td><a href="http://www.unidata.ucar.edu/software/netcdf-java/documentation.htm">http://www.unidata.ucar.edu/software/netcdf-java/documentation.htm</a></td>
+<td></td>
+</tr>
+
 </tbody>
 </table>
 
