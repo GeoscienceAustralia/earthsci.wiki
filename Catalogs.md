@@ -91,5 +91,14 @@ Connect to data readable by the Unidata NetCDF library
 </tbody>
 </table>
 
+### 2. Lazy load catalog elements
+Where appropriate, the catalog mechanism should lazy load child nodes as the user expands the tree elements. This will help ensure network bandwidth is not consumed loading data the user never sees.
+
+### 3. Reload of catalog elements
+The user should be able to trigger a reload of a catalog tree below a selected node. This should refresh child nodes and metadata as appropriate.
+
+### 4. View catalog metadata
+It should be possible to view metadata associated with any node in the catalog tree. This metadata should be appropriate to the underlying data source.
+
 ## Design
 
