@@ -1,0 +1,1 @@
+This page describes how to add new catalog providers to add support for additional data sources.
