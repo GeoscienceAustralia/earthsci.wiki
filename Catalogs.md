@@ -10,7 +10,7 @@ The catalog mechanism should provide the ability to access multiple disparate da
 
 <table>
 <thead>
-<tr>
+<tr style="font-weight: bold; background-color: #dddddd;">
 <td>Source</td><td>Priority</td><td>Description</td><td>Notes</td><td>Issue</td>
 </tr>
 </thead>
