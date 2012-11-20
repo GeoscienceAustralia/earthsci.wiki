@@ -49,10 +49,30 @@ Connect to an existing CSW service and have the available layer hierarchy appear
 </tr>
 
 <tr>
-<td>OGC WMS/WFS/WCS</td>
+<td>OGC WMS / WFS / WCS</td>
 <td>1</td>
 <td>
 Connect to an existing WMS/WFS/WCS service and have available layers appear in the catalog tree.
+</td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td>GOCAD project</td>
+<td>1</td>
+<td>
+Connect to a GOCAD project file and have the project hierarchy appear in the catalog tree.
+</td>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td>GeoModeller project</td>
+<td>2</td>
+<td>
+Connect to a Geomodeller project and have it's contents appear in the catalog tree.
 </td>
 <td></td>
 <td></td>
