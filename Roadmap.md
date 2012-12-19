@@ -17,7 +17,8 @@ Develop central mechanism for reporting notifications to users and receiving fee
 ### 0.1.5 - Progress manager
 Develop central mechanism for reporting and viewing progress of long running jobs
 
-### 0.1.6 - Resource retrieval manager	Develop a central extensible mechanism for retrieving and caching resources from arbitrary URLs
+### 0.1.6 - Resource retrieval manager
+Develop a central extensible mechanism for retrieving and caching resources from arbitrary URLs
 
 ### 0.1.7 - Catalog model
 Develop a flexible catalog mechanism to replace the existing dataset.xml concept. Provide backwards support for existing dataset.xml mechanism.
