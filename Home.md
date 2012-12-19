@@ -7,4 +7,5 @@ The vision for `EarthSci` is to take the best features of the [GA World Wind Sui
 `EarthSci RCP` is still in pre-alpha development and is not intended for use in any production environment. Development is ongoing - stay tuned! For a production-ready platform, consider the [GA World Wind Suite](https://github.com/ga-m3dv/ga-worldwind-suite).
 
 ## Contents ##
+- [[Roadmap]]: A brief description of planned project milestones
 - [[Developer's guide]]: A developer's guide to get you up and running with the project codebase
