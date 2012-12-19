@@ -1,4 +1,4 @@
-This page gives a brief roadmap of development directions for the 'EarthSci' platform. It includes major milestones and is intended to give some insight into the project priorities as we see them.
+This page gives a brief roadmap of development directions for the `EarthSci` platform. It includes major milestones and is intended to give some insight into the project priorities as we see them.
 
 ## 0.1	Milestone 1 (Quarter 4, 2012)
 
