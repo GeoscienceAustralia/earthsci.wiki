@@ -27,3 +27,6 @@ Plugins can override the default theme by providing a replacement CSS file and r
 2. Register the theme with the Eclipse theme engine using the `org.eclipse.e4.ui.css.swt.theme` extension point
 3. Reference the theme with the `au.gov.ga.earthsci.application.defaultTheme` extension
 4. Add your theme plugin to the product run configuration of your product
+
+## Replacing icons ##
+Plugins can replace individual element icons by using
