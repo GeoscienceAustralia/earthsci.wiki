@@ -19,9 +19,6 @@ This page gives a summary of available extension points within the EarthSci plat
 
 ### Catalogs ###
 <dl>
-<dt>au.gov.ga.earthsci.core.model.catalog.provider</dt>
-<dd>Register a class that is able to load a catalog tree structure from a provided source URI.</dd>
-
 <dt>au.gov.ga.earthsci.application.catalogTreeLabelProvider</dt>
 <dd>Register a class able to provide labels and/or icons for nodes contributed by catalog providers.</dd>
 </dl>
