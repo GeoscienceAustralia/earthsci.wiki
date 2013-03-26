@@ -1,0 +1,1 @@
+In order to ensure consistency within the codebase, and to minimise noise in the merge diffs caused by mis-matched formatting, the EarthSci project has adopted a consistent coding style. This style should be used by all developers when contributing to the project, including patches contributed via pull requests etc.
