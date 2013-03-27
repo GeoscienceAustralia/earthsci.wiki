@@ -30,8 +30,8 @@ The main features of the style used in the project are:
 * Double-indenting on wrapped lines
 * Appropriate use of whitespace to increase readability
 
-An Eclipse code formatter is available [here](http://github.com/ga-m3dv/ga-earthsci-rcp/wiki/files/earthsci-code-formatter.xml).
-This can be imported into Eclipse using `Window->Preferences->Java->Code Style->Formatter->Import...`. 
+An Eclipse code formatter that implements the EarthSci code style is available [here](http://github.com/ga-m3dv/ga-earthsci-rcp/wiki/files/earthsci-code-formatter.xml). 
+This formatter has been embedded into the plugin projects. You can also apply it as a global default by importing it into Eclipse using `Window->Preferences->Java->Code Style->Formatter->Import...`. 
 
 We highly recommend using the Eclipse "Save actions" feature to perform formatting and code 
 cleanup on source code on save. To activate this feature, goto `Window->Preferences->Java->Editor->Save actions`
@@ -39,6 +39,8 @@ cleanup on source code on save. To activate this feature, goto `Window->Preferen
 We recommend using the following settings:
 
 <img src="http://github.com/ga-m3dv/ga-earthsci-rcp/wiki/images/javaSaveActions.jpg"/>
+
+These settings have also been embedded into the plugin projects.
 
 <a name="xml"/>
 ## XML
