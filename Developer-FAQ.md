@@ -32,3 +32,12 @@ This usually occurs when running from within Eclipse with a mis-configured run c
 This will show any missing plugins needed to launch the application. You can either manually fix the configuration by selecting the missing plugins, or you can try "Add Required Plug-ins" to automatically resolve mandatory plugins.
 
 This process can be a bit fiddly to get right, but once setup will require little change.
+
+If you can't get a certain run configuration to run, or you are getting lots of errors (eg when opening the Preferences panel), you can revert to a working run configuration by following these steps:
+
+1. Delete any run configurations associated with the au.gov.ga.earthsci.application.product product.
+2. Open the au.gov.ga.earthsci.application.product file in the au.gov.ga.earthsci.application.product plugin, and click the little play button ("Launch an Eclipse application"). The configuration will fail to run with the "No application id has been found" error.
+3. Open the "Run Configurations..." dialog, navigate to the Plug-ins tab, unselect "Include optional dependencies when computing required plugins", select "Validate plug-ins automatically prior to launching", and click "Add Required Plug-ins".
+4. Add any optional plugins you want to include in the configuration (such as a theme plugin or any plugins you're working on).
+5. Delete your workspace folder (defined in the run configuration under Workspace Data->Location on the Main tab).
+6. The configuration should now run.
