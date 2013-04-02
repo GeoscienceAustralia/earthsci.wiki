@@ -7,3 +7,7 @@ For a more practical discussion on how to use and extend many of the features li
 * Notification API **(TODO)**
 * [[Catalogs]] **(TODO)**
 * Layers **(TODO)**
+* Intent API **(TODO)**
+* Bookmarks **(TODO)**
+* Injectables **(TODO)**
+* Themeing **(TODO)**
