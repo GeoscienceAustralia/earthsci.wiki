@@ -31,11 +31,11 @@ The framework provides a `core.math.interpolation` package that contains useful 
 
 **5. Register the classes against the appropriate extension points**
 
-For the creator: `au.gov.ga.earthsci.bookmark.creator`
+For the creator: `au.gov.ga.earthsci.bookmark.creators`
 
-For the exporter: `au.gov.ga.earthsci.bookmark.exporter`
+For the exporter: `au.gov.ga.earthsci.bookmark.exporters`
 
-For the applicator: `au.gov.ga.earthsci.bookmark.applicator`
+For the applicator: `au.gov.ga.earthsci.bookmark.applicators`
 
 **6. Create a new IBookmarkPropertyEditor**
 
