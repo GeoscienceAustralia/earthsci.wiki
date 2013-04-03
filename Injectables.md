@@ -1,5 +1,3 @@
-### Injectables ###
-
 One of the biggest advantages of the Eclipse 4 Application Platform (E4AP) is the [dependency injection](http://wiki.eclipse.org/Eclipse4/RCP/Dependency_Injection) mechanism it uses. This allows for good modularity and low coupling between plugins.
 
 The `au.gov.ga.earthsci.injectable` plugin contains the `au.gov.ga.earthsci.injectables` extension point which allows plugins to define classes that will be instantiated and then injected with (and optionally injected into) the application's [Eclipse context](http://wiki.eclipse.org/E4/Contexts).
