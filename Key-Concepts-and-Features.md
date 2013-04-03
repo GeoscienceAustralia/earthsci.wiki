@@ -9,5 +9,5 @@ For a more practical discussion on how to use and extend many of the features li
 * Layers **(TODO)**
 * Intent API **(TODO)**
 * Bookmarks **(TODO)**
-* Injectables **(TODO)**
+* [[Injectables]] **(TODO)**
 * Themeing **(TODO)**
