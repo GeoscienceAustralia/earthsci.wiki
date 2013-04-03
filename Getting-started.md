@@ -73,7 +73,7 @@ The following is the recommended development environment for the project.
 ### Required: ###
 * Java 1.6+ (http://www.java.com)
 * Eclipse IDE (http://www.eclipse.org/downloads/)
-    * Juno+
+    * Kepler 4.3M6+
     * Plugin Development Extensions (PDE) (http://www.eclipse.org/pde/)
 * Apache Maven 3.0.4+ (http://maven.apache.org/)
 * Apache Ant (http://ant.apache.org)
