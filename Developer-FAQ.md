@@ -18,6 +18,12 @@ Sometimes the Tycho reactor build runs out of heap space during the build. This 
 ```
 If you are launching maven as an external tool within Eclipse, the MAVEN_OPTS variable can be set on the "Environment" tab of the run configuration.
 
+### Maven/tycho build always querying p2 indexes
+This is a known bug in Maven/tycho. A solution that will speed up build time is to run the build with the offline (```-o``` or ```--offline```) flag. This will not query out to remote repos.
+
+See:
+http://stackoverflow.com/questions/10085485/disable-fetching-of-p2-repository-indexes
+
 <a name="running"/>
 ## Running the project
 
