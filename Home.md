@@ -8,5 +8,4 @@ The vision for `EarthSci` is to take the best features of the [GA World Wind Sui
 
 ## Contents ##
 - [[Roadmap]]: A brief description of planned project milestones
-- [[Quick Start guide]]: A summary guide designed to get the project up and running in the shortest possible time
 - [[Developer's guide]]: A developer's guide to get you up and running with the project codebase
