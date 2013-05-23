@@ -127,7 +127,7 @@ To fork the repository follow the instructions [here](http://help.github.com/for
 <a name="setupeclipse"/>
 ## Setting up in Eclipse ##
 
-The source code for the `ga-worldwind-suite` is organised into a collection of Eclipse projects that can be easily imported. Eclipse can be downloaded [here](www.eclipse.org). Once you have obtained a copy of the source code, the following approaches can be used to setup the project within Eclipse.
+The source code for `ga-earthsci-rcp` is organised into a collection of Eclipse projects that can be easily imported. Eclipse can be downloaded [here](www.eclipse.org). Once you have obtained a copy of the source code, the following approaches can be used to setup the project within Eclipse.
 
 ### Using Eclipse without Git integration ###
 This option is appropriate if you downloaded the source code as a zip archive or similar, or if you prefer to interact with Git through a command line or external client etc.
