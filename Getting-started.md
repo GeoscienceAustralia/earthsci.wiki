@@ -75,6 +75,7 @@ The following is the recommended development environment for the project.
 * Eclipse IDE (http://www.eclipse.org/downloads/)
     * Kepler 4.3M6+ (http://download.eclipse.org/eclipse/downloads/)
     * Plugin Development Extensions (PDE) (http://www.eclipse.org/pde/)
+    * UOMo 0.7+ (http://www.eclipse.org/uomo/download.php)
 * Apache Maven 3.0.4+ (http://maven.apache.org/)
 * Apache Ant (http://ant.apache.org)
 * Git (http://git-scm.com/)
