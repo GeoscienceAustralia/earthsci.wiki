@@ -7,9 +7,7 @@ Below are some screenshots of the EarthSci platform, demonstrating some of its f
 	 alt="The application after initial startup."/>
 
 </figure>
-
-<p/>
-
+<br/>
 <figure>
 <figcaption><strong>The colour map page of the import raster model wizard<strong></figcaption>
 <br/>
@@ -17,7 +15,7 @@ Below are some screenshots of the EarthSci platform, demonstrating some of its f
 	 alt="The colour map page of the import raster model wizard."/>
 </figure>
 
-<p/>
+<br/>
 
 <figure>
 <figcaption><strong>A 3D sub-surface model created from a raster file<strong></figcaption>
@@ -26,11 +24,11 @@ Below are some screenshots of the EarthSci platform, demonstrating some of its f
 	 alt="A 3D sub-surface model created from a raster file"/>
 </figure>
 
-<p/>
+<br/>
 
 <figure>
 <figcaption><strong>Layers added from a connected Catalog<strong></figcaption>
 <br/>
-<img src="http://github.com/ga-m3dv/ga-earthsci-rcp/wiki/images/screenshots/layerCatalogs01.jpg"
+<img src="http://github.com/ga-m3dv/ga-earthsci-rcp/wiki/images/screenshots/layersCatalogs01.jpg"
 	 alt="Layers added from a connected Catalog"/>
 </figure>
