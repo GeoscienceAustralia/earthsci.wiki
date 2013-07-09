@@ -3,11 +3,12 @@ This page details some of the key concepts in the `EarthSci` platform. It includ
 For a more practical discussion on how to use and extend many of the features listed here, refer to the [[Developer's Guide]].
 
 ## Contents
-* Resource Retrieval API **(TODO)**
-* Notification API **(TODO)**
+* [[Intent API]] **(TODO)**
+* Resource Retrieval **(TODO)**
+* Notifications **(TODO)**
+* Logging **(TODO)**
+* [[Injectables]] **(TODO)**
 * [[Catalogs]] **(TODO)**
 * Layers **(TODO)**
-* [[Intent API]] **(TODO)**
 * Bookmarks **(TODO)**
-* [[Injectables]] **(TODO)**
-* Themeing **(TODO)**
+* Theming and Branding **(TODO)**

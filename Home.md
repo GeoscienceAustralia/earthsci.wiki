@@ -14,3 +14,4 @@ The vision for `EarthSci` is to take the best features of the [GA World Wind Sui
 - [[Screenshots]]: Some screenshots of the platform in action
 - [[Roadmap]]: A brief description of planned project milestones
 - [[Developer's guide]]: A developer's guide to get you up and running with the project codebase
+- [[Key APIs and Features]]: A more in-depth look at some of the APIs and features within the platform
