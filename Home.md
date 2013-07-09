@@ -1,3 +1,5 @@
+<img src="http://github.com/ga-m3dv/ga-earthsci-rcp/wiki/images/earthsci-logo.png"/>
+
 ## Introduction ##
 `EarthSci RCP` is an Eclipse RCP platform for creating applications for the visualisation of earth science data. It is an evolution of the existing [GA World Wind Suite](https://github.com/ga-m3dv/ga-worldwind-suite) built on the [NASA World Wind Java SDK](http://worldwind.arc.nasa.gov/java/).
 
