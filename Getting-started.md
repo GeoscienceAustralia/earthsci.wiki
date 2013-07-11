@@ -123,6 +123,7 @@ The following is the recommended development environment for the project.
     * Plugin Development Extensions (PDE) (http://www.eclipse.org/pde/)
     * UOMo 0.7+ (http://www.eclipse.org/uomo/download.php)
     * PDE Tools (https://github.com/jeeeyul/pde-tools)
+    * ICU4J Replacement plug-in (com.ibm.icu.base) (http://download.eclipse.org/tools/orbit/downloads/)
 * Apache Maven 3.0.4+ (http://maven.apache.org/)
 * Apache Ant (http://ant.apache.org)
 * Git (http://git-scm.com/)
