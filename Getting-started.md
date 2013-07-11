@@ -3,6 +3,7 @@ This page provides a brief overview of the project, its structure, and how to ob
 ## Contents ##
 - [Overview](#overview)
 - [Project structure](#structure)
+-- [Plugins and features](#pluginsFeatures)
 - [Development environment](#devenv)
 - [Getting the source code](#gettingsource)
 - [Setting up in Eclipse](#setupeclipse)
@@ -37,32 +38,77 @@ The overall project structure is as follows:
     |- externals\			Contains all included third-party plugins (e.g. NASA World Wind)
     |- plugins\				Contains all plugin projects developed as part of the platform. This includes test plugins.
     |- features\			Contains all feature projects developed as part of the platform. This includes product features.
-    |- webstart\			Contains a utility project used to generate webstart JNLP definitions for 
+    |- webstart\			Contains a utility project used to generate webstart JNLP definitions for
+    |- verifier\			Contains a utility project that checks the configuration of plugins and features and fails the build if it detects mis-configured projects etc. 
 
-### Plugins ###
+<a name="pluginsFeatures"/>
+### Plugins and Features ###
+
+The project follows the Eclipse application pattern, and is composed of a number of plugins (or bundles) and features (groups of plugins that are related).
 
 <table>
 	<thead><tr><td><b>Plugin</b></td><td><b>Description</b></td></tr></thead>
 	<tbody>
 		<tr><td>au.gov.ga.earthsci.core</td><td>The core, non-UI components of the EarthSci platform</td></tr>
 		<tr><td>au.gov.ga.earthsci.core.tests</td><td>Tests for the core plugin</td></tr>
+		
 		<tr><td>au.gov.ga.earthsci.application</td><td>The core UI components of the EarthSci platform</td></tr>
 		<tr><td>au.gov.ga.earthsci.application.tests</td><td>Tests for the application UI plugin</td></tr>
+		
+		<tr><td>au.gov.ga.earthsci.common</td><td>Shared, reusable non-UI components</td></tr>
+		<tr><td>au.gov.ga.earthsci.common.tests</td><td>Tests for the common components</td></tr>
+		<tr><td>au.gov.ga.earthsci.common.ui</td><td>Shared, reusable UI components</td></tr>
+
+		<tr><td>au.gov.ga.earthsci.eclipse.extras</td><td>A copy of some internal Eclipse RCP components for use in the application</td></tr>
+		<tr><td>au.gov.ga.earthsci.jface.extras</td><td>A copy of some internal JFace components for use in the application</td></tr>
+		<tr><td>org.eclipse.ui.workbench.compatibility</td><td>Some adapters for working with the Workbench in an e4 application</td></tr>
+
+		<tr><td>au.gov.ga.earthsci.injectable</td><td>Provides a mechanism for having arbitrary objects participate in the DI mechanism</td></tr>
+
+		<tr><td>au.gov.ga.earthsci.intent</td><td>The Intent API</td></tr>
+
+		<tr><td>au.gov.ga.earthsci.logging</td><td>Provides configuration to enable <a href="http://www.slf4j.org/">SLF4J</a> logging</td></tr>
+
+		<tr><td>au.gov.ga.earthsci.catalog</td><td>The core Catalog API</td></tr>
+		<tr><td>au.gov.ga.earthsci.catalog.tests</td><td>Tests for the core Catalog API</td></tr>
+		<tr><td>au.gov.ga.earthsci.catalog.ui</td><td>The basic UI components for the Catalog API</td></tr>
+		<tr><td>au.gov.ga.earthsci.catalog.ui.tests</td><td>Tests for the Catalog API UI components</td></tr>
+		<tr><td>au.gov.ga.earthsci.catalog.dataset</td><td>A catalog implementation that reads legacy dataset.xml files</td></tr>
+		<tr><td>au.gov.ga.earthsci.catalog.directory</td><td>A catalog implementation that reads from a local file system</td></tr>
+		<tr><td>au.gov.ga.earthsci.catalog.wms</td><td>A catalog implementation that reads from <a href="http://www.opengeospatial.org/standards/wms">OGC WMS</a> services</td></tr>
+
+		<tr><td>au.gov.ga.earthsci.layer.ui</td><td>Basic UI components for interacting with the Layer API</td></tr>
+		<tr><td>au.gov.ga.earthsci.layer.ui.tests</td><td>Tests for the Layer UI components</td></tr>
+
+		<tr><td>au.gov.ga.earthsci.bookmark</td><td>The core Bookmark API</td></tr>
+		<tr><td>au.gov.ga.earthsci.bookmark.tests</td><td>Tests for the core Bookmark API</td></tr>
+		<tr><td>au.gov.ga.earthsci.bookmark.ui</td><td>The basic UI components for the Bookmark API</td></tr>
+		<tr><td>au.gov.ga.earthsci.bookmark.ui.tests</td><td>Tests for Bookmark API UI components</td></tr>
+
+		<tr><td>au.gov.ga.earthsci.notification</td><td>The core Notification API</td></tr>
+		<tr><td>au.gov.ga.earthsci.notification.tests</td><td>Tests for the core Notification API</td></tr>
+		<tr><td>au.gov.ga.earthsci.notification.ui</td><td>The basic UI components for the Notification mechanism</td></tr>
 		<tr><td>au.gov.ga.earthsci.notification.popup</td><td>A plugin that provides a popup notification receiver</td></tr>
-		<tr><td>au.gov.ga.earthsci.injectable</td><td>A plugin used to easily incorporate objects created outside the application lifecycle manager in the Eclipse E4 dependency injection mechanism</td></tr>
-		<tr><td>au.gov.ga.earthsci.logging</td><td>Configures the SLF4J logging framework for the EarthSci application</td></tr>
+		
+		<tr><td>au.gov.ga.earthsci.model</td><td>The core 3D Model API</td></tr>
+		<tr><td>au.gov.ga.earthsci.model.tests</td><td>Tests for the core 3D Model API</td></tr>
+		<tr><td>au.gov.ga.earthsci.model.core</td><td>Basic implementations for the 3D Model API</td></tr>
+		<tr><td>au.gov.ga.earthsci.model.core.tests</td><td>Tests for the basic 3D Model API implementations</td></tr>
+		<tr><td>au.gov.ga.earthsci.model.ui</td><td>Basic UI components for the 3D Model API</td></tr>
+
 		<tr><td>au.gov.ga.earthsci.worldwind</td><td>Extensions and utilities for the NASA WorldWind SDK, used to provided additional layer types etc.</td></tr>
 		<tr><td>au.gov.ga.earthsci.worldwind.tests</td><td>Tests for the au.gov.ga.earthsci.worldwind plugin</td></tr>
 	</tbody>
 </table>
 
-### Features ###
+<br/>
 
 <table>
 	<thead><tr><td><b>Feature</b></td><td><b>Description</b></td></tr></thead>
 	<tbody>
 		<tr><td>au.gov.ga.earthsci.feature</td><td>The core feature of the EarthSci platform</td></tr>
 		<tr><td>au.gov.ga.earthsci.product</td><td>The product feature of the EarthSci platform</td></tr>
+		<tr><td>org.eclipse.rcp.minimal</td><td>A cut-down Eclipse RCP feature that removes unneeded plugins</td></tr>
 	</tbody>
 </table>
 
