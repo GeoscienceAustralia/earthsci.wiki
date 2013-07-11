@@ -3,7 +3,7 @@ This page provides a brief overview of the project, its structure, and how to ob
 ## Contents ##
 - [Overview](#overview)
 - [Project structure](#structure)
--- [Plugins and features](#pluginsFeatures)
+	- [Plugins and features](#pluginsFeatures)
 - [Development environment](#devenv)
 - [Getting the source code](#gettingsource)
 - [Setting up in Eclipse](#setupeclipse)
