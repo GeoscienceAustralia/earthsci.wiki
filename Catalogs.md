@@ -20,7 +20,29 @@ obtain metadata etc.).
 <a name="api"/>
 ## API
 
+<img src="https://github.com/ga-m3dv/ga-earthsci-rcp/wiki/images/diagrams/catalog/catalogNodeClassDiagram.png" style="float:center;"/>
 
+The primary class in the catalog API is the `ICatalogTreeNode`. This represents a single element in the hierarchy of a catalog. 
+Implementations may provide access to information relevant for the catalog type in question 
+(for example, a WMS implementation might give access to the capabilities document of the parent service).
+
+A base `AbstractCatalogTreeNode` class is provided that implements many of the boilerplate methods 
+needed to create a new catalog node type. It is recommended that you extend this class if possible, 
+rather than implement `ICatalogTreeNode` directly. 
+
+A number of utility implementations are provided:
+
+- `ErrorCatalogTreeNode` - A special node that represents a failed load of a node in the catalog tree. Allows users to access the source of the error.
+- `LoadingCatalogTreeNode` - Used to represent that children of a catalog node are being loaded. Provides a nice spinner icon.
+
+The `ICatalogModel` serves as the top-level domain model for the the catalog API. It maintains a special (hidden) root node that then
+contains all other top-level catalogs that have been added to the system. There should only ever be a single `ICatalogModel` instance
+per application.
+
+<img src="https://github.com/ga-m3dv/ga-earthsci-rcp/wiki/images/diagrams/catalog/catalogIntentClassDiagram.png" style="float:center;"/>
+
+Catalogs are loaded using the [[Intent API]]. Implementors should register intent handlers with a return 
+type of `ICatalogTreeNode`.
 
 <a name="pluginStructure"/>
 ## Plugin structure
