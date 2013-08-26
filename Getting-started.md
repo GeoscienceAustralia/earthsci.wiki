@@ -121,8 +121,7 @@ The following is the recommended development environment for the project.
 * Eclipse IDE (http://www.eclipse.org/downloads/)
     * Kepler 4.3M6+ (http://download.eclipse.org/eclipse/downloads/)
     * Plugin Development Extensions (PDE) (http://www.eclipse.org/pde/)
-    * UOMo 0.7+ (http://www.eclipse.org/uomo/download.php)
-    * PDE Tools (https://github.com/jeeeyul/pde-tools)
+    * Eclipse e4 Tools / CSS Spy (http://download.eclipse.org/e4/downloads/)
     * ICU4J Replacement plug-in (com.ibm.icu.base) (http://download.eclipse.org/tools/orbit/downloads/)
 * Apache Maven 3.0.4+ (http://maven.apache.org/)
 * Apache Ant (http://ant.apache.org)
@@ -131,7 +130,6 @@ The following is the recommended development environment for the project.
 ### Recommended: ###
 * Additional Eclipse IDE plugins 
     * Eclipse EGit (http://www.eclipse.org/egit/download/)
-    * Eclipse e4 Tools / CSS Spy (http://download.eclipse.org/e4/downloads/)
     * m2e (Maven integration for Eclipse)
 * Internet access
 
