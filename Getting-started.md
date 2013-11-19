@@ -123,6 +123,7 @@ The following is the recommended development environment for the project.
     * Plugin Development Extensions (PDE) (http://www.eclipse.org/pde/)
     * Eclipse e4 Tools / CSS Spy (http://download.eclipse.org/e4/downloads/)
     * ICU4J Replacement plug-in (com.ibm.icu.base) (http://download.eclipse.org/tools/orbit/downloads/)
+    * Eclipse Sapphire 0.7.0 (http://eclipse.org/sapphire/) - currently not released, pre-release update site available here: https://github.com/ga-m3dv/earthsci-sapphire-0.7.0-updatesite
 * Apache Maven 3.0.4+ (http://maven.apache.org/)
 * Apache Ant (http://ant.apache.org)
 * Git (http://git-scm.com/)
