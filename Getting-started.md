@@ -117,13 +117,13 @@ The project follows the Eclipse application pattern, and is composed of a number
 The following is the recommended development environment for the project.
 
 ### Required: ###
-* Java 1.6+ (http://www.java.com)
+* Java 1.7+ (http://www.java.com)
 * Eclipse IDE (http://www.eclipse.org/downloads/)
-    * Kepler 4.3M6+ (http://download.eclipse.org/eclipse/downloads/)
+    * Kepler 4.4RC3+ (http://download.eclipse.org/eclipse/downloads/)
     * Plugin Development Extensions (PDE) (http://www.eclipse.org/pde/)
-    * Eclipse e4 Tools / CSS Spy (http://download.eclipse.org/e4/downloads/)
+    * Eclipse e4 Tools (http://download.eclipse.org/e4/downloads/)
     * ICU4J Replacement plug-in (com.ibm.icu.base) (http://download.eclipse.org/tools/orbit/downloads/)
-    * Eclipse Sapphire 0.7.0 (http://eclipse.org/sapphire/)
+    * Eclipse Sapphire 0.8+ (http://eclipse.org/sapphire/)
 * Apache Maven 3.0.4+ (http://maven.apache.org/)
 * Apache Ant (http://ant.apache.org)
 * Git (http://git-scm.com/)
