@@ -119,9 +119,9 @@ The following is the recommended development environment for the project.
 ### Required: ###
 * Java 1.7+ (http://www.java.com)
 * Eclipse IDE (http://www.eclipse.org/downloads/)
-    * Kepler 4.4RC3+ (http://download.eclipse.org/eclipse/downloads/)
+    * Luna 4.4RC4+ (http://download.eclipse.org/eclipse/downloads/)
     * Plugin Development Extensions (PDE) (http://www.eclipse.org/pde/)
-    * Eclipse e4 Tools (http://download.eclipse.org/e4/downloads/)
+    * Eclipse e4 Tools (http://download.eclipse.org/e4/downloads/) - until a Luna version is released use the integration builds
     * ICU4J Replacement plug-in (com.ibm.icu.base) (http://download.eclipse.org/tools/orbit/downloads/)
     * Eclipse Sapphire 0.8+ (http://eclipse.org/sapphire/)
 * Apache Maven 3.0.4+ (http://maven.apache.org/)
