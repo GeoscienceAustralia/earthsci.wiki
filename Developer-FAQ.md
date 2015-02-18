@@ -47,3 +47,22 @@ If you can't get a certain run configuration to run, or you are getting lots of 
 4. Add any optional plugins you want to include in the configuration (such as a theme plugin or any plugins you're working on).
 5. Delete your workspace folder (defined in the run configuration under Workspace Data->Location on the Main tab).
 6. The configuration should now run.
+
+### Odd "invalid operation on fragment" or "workbench not created" errors on startup
+
+This is likely caused by OSGi bundles starting in the wrong order. The Eclipse plugin / OSGi bundle mechanism uses a 'start level' system to dictate what order bundles should load in, and whether they should auto-start or not.
+
+When running from Eclipse these can be set in the run configuration under "Plugins".
+
+The Webstart configuration is setup in the webstart project `build.xml` in the `generate-jnlp` goal.
+
+The following configuration is known to work:
+
+1. Default start level "4"
+2. Auto-start defaulted to "false"
+3. The following bundles adjusted as below:
+    * `org.eclipse.core.runtime`: Auto-start="true"
+    * `org.eclipse.equinox.common`: Auto-start="true"
+    * `org.eclipse.equinox.ds`: Auto-start="true"
+    * `org.eclipse.ui.ide`: Start-level="10"
+    * `org.eclipse.osgi`: Start-level="-1"
