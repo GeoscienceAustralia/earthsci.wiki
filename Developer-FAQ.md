@@ -66,3 +66,9 @@ The following configuration is known to work:
     * `org.eclipse.equinox.ds`: Auto-start="true"
     * `org.eclipse.ui.ide`: Start-level="10"
     * `org.eclipse.osgi`: Start-level="-1"
+
+### The UI looks mostly ok, but all the parts are missing toolbars and menus etc.
+
+Eclipse e4 uses an application UI model to maintain state of the application layout etc. between invocations of the application. Sometimes, particularly when running from an IDE, this can become stale/corrupted and cause the UI to fail to load correctly.
+
+The easiest way to fix the problem is to launch the application with `-clearPersistedState`. There is a ticket (#78) open to address this problem.
