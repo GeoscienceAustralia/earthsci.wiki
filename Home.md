@@ -8,7 +8,7 @@ The vision for `EarthSci` is to take the best features of the [GA World Wind Sui
 	 alt="The EarthSci visualisation platform"/>
 
 ##Important:##
-`EarthSci` is still in pre-alpha development and is not intended for use in any production environment. Development is ongoing - stay tuned! For a production-ready platform, consider the [GA World Wind Suite](https://github.com/ga-m3dv/ga-worldwind-suite).
+`EarthSci` is still in beta development. Development is ongoing - stay tuned!
 
 ## Contents ##
 - [[Screenshots]]: Some screenshots of the platform in action
