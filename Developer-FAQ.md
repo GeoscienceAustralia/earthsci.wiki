@@ -2,12 +2,11 @@ This page lists FAQs and common issues encountered by developers. Have a quick l
 
 Contents:
 
-<ul>
- <li><a href="#building">Building the project</a></li>
- <li><a href="#running">Running the project</a></li>
-</ul>
+* [Building the project](#building)
+* [Running the project](#running)
 
 <a name="building"/>
+
 ## Building the project
 
 ### java.lang.OutOfMemoryError during Maven/tycho build
@@ -25,6 +24,7 @@ See:
 http://stackoverflow.com/questions/10085485/disable-fetching-of-p2-repository-indexes
 
 <a name="running"/>
+
 ## Running the project
 
 ### "No application ID found" exception on startup

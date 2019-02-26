@@ -11,6 +11,7 @@ This page provides a brief overview of the project, its structure, and how to ob
 - [Building from Maven](#buildmaven)
 
 <a name="overview"/>
+
 ## Overview ##
 
 The `EarthSci RCP` project is a Java based platform built on [Eclipse e4 / RCP](http://www.eclipse.org/e4/). It's primary purpose is for the visualisation of earth science data, and it makes extensive use of the [NASA World Wind Java SDK](http://worldwind.arc.nasa.gov/java/) to provide a 3D virtual globe visualisation environment.
@@ -30,6 +31,7 @@ The e4/RCP platform was chosen because it provides a number of desired features 
 For developers unfamiliar with Eclipse development, take a look at the excellent tutorials maintained by Lars Vogel at [Vogella.com](http://www.vogella.com/eclipse.html).
 
 <a name="structure"/>
+
 ## Project structure ##
 The overall project structure is as follows:
 
@@ -42,91 +44,79 @@ The overall project structure is as follows:
     |- verifier\			Contains a utility project that checks the configuration of plugins and features and fails the build if it detects mis-configured projects etc. 
 
 <a name="pluginsFeatures"/>
+
 ### Plugins and Features ###
 
 The project follows the Eclipse application pattern, and is composed of a number of plugins (or bundles) and features (groups of plugins that are related).
 
-<table>
-	<thead><tr><td><b>Plugin</b></td><td><b>Description</b></td></tr></thead>
-	<tbody>
-		<tr><td>au.gov.ga.earthsci.core</td><td>The core, non-UI components of the EarthSci platform</td></tr>
-		<tr><td>au.gov.ga.earthsci.core.tests</td><td>Tests for the core plugin</td></tr>
-		
-		<tr><td>au.gov.ga.earthsci.application</td><td>The core UI components of the EarthSci platform</td></tr>
-		<tr><td>au.gov.ga.earthsci.application.tests</td><td>Tests for the application UI plugin</td></tr>
-		
-		<tr><td>au.gov.ga.earthsci.common</td><td>Shared, reusable non-UI components</td></tr>
-		<tr><td>au.gov.ga.earthsci.common.tests</td><td>Tests for the common components</td></tr>
-		<tr><td>au.gov.ga.earthsci.common.ui</td><td>Shared, reusable UI components</td></tr>
+Plugin|Description
+------|-----------
+au.gov.ga.earthsci.core|The core, non-UI components of the EarthSci platform
+au.gov.ga.earthsci.core.tests|Tests for the core plugin
+au.gov.ga.earthsci.application|The core UI components of the EarthSci platform
+au.gov.ga.earthsci.application.tests|Tests for the application UI plugin
+au.gov.ga.earthsci.common|Shared, reusable non-UI components
+au.gov.ga.earthsci.common.tests|Tests for the common components
+au.gov.ga.earthsci.common.ui|Shared, reusable UI components
+au.gov.ga.earthsci.eclipse.extras|A copy of some internal Eclipse RCP components for use in the application
+au.gov.ga.earthsci.jface.extras|A copy of some internal JFace components for use in the application
+org.eclipse.ui.workbench.compatibility|Some adapters for working with the Workbench in an e4 application
+au.gov.ga.earthsci.injectable|Provides a mechanism for having arbitrary objects participate in the DI mechanism
+au.gov.ga.earthsci.intent|The Intent API
+au.gov.ga.earthsci.logging|Provides configuration to enable [SLF4J](http://www.slf4j.org/) logging
+au.gov.ga.earthsci.catalog|The core Catalog API
+au.gov.ga.earthsci.catalog.tests|Tests for the core Catalog API
+au.gov.ga.earthsci.catalog.ui|The basic UI components for the Catalog API
+au.gov.ga.earthsci.catalog.ui.tests|Tests for the Catalog API UI components
+au.gov.ga.earthsci.catalog.dataset|A catalog implementation that reads legacy dataset.xml files
+au.gov.ga.earthsci.catalog.directory|A catalog implementation that reads from a local file system
+au.gov.ga.earthsci.catalog.wms|A catalog implementation that reads from [OGC WMS](http://www.opengeospatial.org/standards/wms) services
+au.gov.ga.earthsci.layer.ui|Basic UI components for interacting with the Layer API
+au.gov.ga.earthsci.layer.ui.tests|Tests for the Layer UI components
+au.gov.ga.earthsci.bookmark|The core Bookmark API
+au.gov.ga.earthsci.bookmark.tests|Tests for the core Bookmark API
+au.gov.ga.earthsci.bookmark.ui|The basic UI components for the Bookmark API
+au.gov.ga.earthsci.bookmark.ui.tests|Tests for Bookmark API UI components
+au.gov.ga.earthsci.notification|The core Notification API
+au.gov.ga.earthsci.notification.tests|Tests for the core Notification API
+au.gov.ga.earthsci.notification.ui|The basic UI components for the Notification mechanism
+au.gov.ga.earthsci.notification.popup|A plugin that provides a popup notification receiver
+au.gov.ga.earthsci.model|The core 3D Model API
+au.gov.ga.earthsci.model.tests|Tests for the core 3D Model API
+au.gov.ga.earthsci.model.core|Basic implementations for the 3D Model API
+au.gov.ga.earthsci.model.core.tests|Tests for the basic 3D Model API implementations
+au.gov.ga.earthsci.model.ui|Basic UI components for the 3D Model API
+au.gov.ga.earthsci.worldwind|Extensions and utilities for the NASA WorldWind SDK, used to provided additional layer types etc.
+au.gov.ga.earthsci.worldwind.tests|Tests for the au.gov.ga.earthsci.worldwind plugin
 
-		<tr><td>au.gov.ga.earthsci.eclipse.extras</td><td>A copy of some internal Eclipse RCP components for use in the application</td></tr>
-		<tr><td>au.gov.ga.earthsci.jface.extras</td><td>A copy of some internal JFace components for use in the application</td></tr>
-		<tr><td>org.eclipse.ui.workbench.compatibility</td><td>Some adapters for working with the Workbench in an e4 application</td></tr>
-
-		<tr><td>au.gov.ga.earthsci.injectable</td><td>Provides a mechanism for having arbitrary objects participate in the DI mechanism</td></tr>
-
-		<tr><td>au.gov.ga.earthsci.intent</td><td>The Intent API</td></tr>
-
-		<tr><td>au.gov.ga.earthsci.logging</td><td>Provides configuration to enable <a href="http://www.slf4j.org/">SLF4J</a> logging</td></tr>
-
-		<tr><td>au.gov.ga.earthsci.catalog</td><td>The core Catalog API</td></tr>
-		<tr><td>au.gov.ga.earthsci.catalog.tests</td><td>Tests for the core Catalog API</td></tr>
-		<tr><td>au.gov.ga.earthsci.catalog.ui</td><td>The basic UI components for the Catalog API</td></tr>
-		<tr><td>au.gov.ga.earthsci.catalog.ui.tests</td><td>Tests for the Catalog API UI components</td></tr>
-		<tr><td>au.gov.ga.earthsci.catalog.dataset</td><td>A catalog implementation that reads legacy dataset.xml files</td></tr>
-		<tr><td>au.gov.ga.earthsci.catalog.directory</td><td>A catalog implementation that reads from a local file system</td></tr>
-		<tr><td>au.gov.ga.earthsci.catalog.wms</td><td>A catalog implementation that reads from <a href="http://www.opengeospatial.org/standards/wms">OGC WMS</a> services</td></tr>
-
-		<tr><td>au.gov.ga.earthsci.layer.ui</td><td>Basic UI components for interacting with the Layer API</td></tr>
-		<tr><td>au.gov.ga.earthsci.layer.ui.tests</td><td>Tests for the Layer UI components</td></tr>
-
-		<tr><td>au.gov.ga.earthsci.bookmark</td><td>The core Bookmark API</td></tr>
-		<tr><td>au.gov.ga.earthsci.bookmark.tests</td><td>Tests for the core Bookmark API</td></tr>
-		<tr><td>au.gov.ga.earthsci.bookmark.ui</td><td>The basic UI components for the Bookmark API</td></tr>
-		<tr><td>au.gov.ga.earthsci.bookmark.ui.tests</td><td>Tests for Bookmark API UI components</td></tr>
-
-		<tr><td>au.gov.ga.earthsci.notification</td><td>The core Notification API</td></tr>
-		<tr><td>au.gov.ga.earthsci.notification.tests</td><td>Tests for the core Notification API</td></tr>
-		<tr><td>au.gov.ga.earthsci.notification.ui</td><td>The basic UI components for the Notification mechanism</td></tr>
-		<tr><td>au.gov.ga.earthsci.notification.popup</td><td>A plugin that provides a popup notification receiver</td></tr>
-		
-		<tr><td>au.gov.ga.earthsci.model</td><td>The core 3D Model API</td></tr>
-		<tr><td>au.gov.ga.earthsci.model.tests</td><td>Tests for the core 3D Model API</td></tr>
-		<tr><td>au.gov.ga.earthsci.model.core</td><td>Basic implementations for the 3D Model API</td></tr>
-		<tr><td>au.gov.ga.earthsci.model.core.tests</td><td>Tests for the basic 3D Model API implementations</td></tr>
-		<tr><td>au.gov.ga.earthsci.model.ui</td><td>Basic UI components for the 3D Model API</td></tr>
-
-		<tr><td>au.gov.ga.earthsci.worldwind</td><td>Extensions and utilities for the NASA WorldWind SDK, used to provided additional layer types etc.</td></tr>
-		<tr><td>au.gov.ga.earthsci.worldwind.tests</td><td>Tests for the au.gov.ga.earthsci.worldwind plugin</td></tr>
-	</tbody>
-</table>
-
-<br/>
-
-<table>
-	<thead><tr><td><b>Feature</b></td><td><b>Description</b></td></tr></thead>
-	<tbody>
-		<tr><td>au.gov.ga.earthsci.feature</td><td>The core feature of the EarthSci platform</td></tr>
-		<tr><td>au.gov.ga.earthsci.product</td><td>The product feature of the EarthSci platform</td></tr>
-		<tr><td>org.eclipse.rcp.minimal</td><td>A cut-down Eclipse RCP feature that removes unneeded plugins</td></tr>
-	</tbody>
-</table>
+Feature|Description
+-------|-----------
+au.gov.ga.earthsci.feature|The core feature of the EarthSci platform
+au.gov.ga.earthsci.product|The product feature of the EarthSci platform
+org.eclipse.rcp.minimal|A cut-down Eclipse RCP feature that removes unneeded plugins
 
 <a name="devenv"/>
+
 ## Development Environment ##
 The following is the recommended development environment for the project.
 
 ### Required: ###
-* Java 1.7+ (http://www.java.com)
+* Java 1.8 (http://www.java.com)
 * Eclipse IDE (http://www.eclipse.org/downloads/)
     * Luna 4.4RC4+ (http://download.eclipse.org/eclipse/downloads/)
     * Plugin Development Extensions (PDE) (http://www.eclipse.org/pde/)
-    * Eclipse e4 Tools (http://download.eclipse.org/e4/downloads/) - until a Luna version is released use the integration builds
+    * E4 Databinding (Incubation) - 0.13.0.v20140928-1736 (use E4 repository below)
     * ICU4J Replacement plug-in (com.ibm.icu.base) (http://download.eclipse.org/tools/orbit/downloads/)
-    * Eclipse Sapphire 0.8+ (http://eclipse.org/sapphire/)
+    * Eclipse Sapphire 8.0.0 (use Sapphire repository below)
 * Apache Maven 3.0.4+ (http://maven.apache.org/)
 * Apache Ant (http://ant.apache.org)
 * Git (http://git-scm.com/)
+
+### Repositories ###
+Repository|URL
+-----------|---
+E4|http://download.eclipse.org/e4/downloads/drops/S-0.17-201501051100/repository
+Sapphire|http://download.eclipse.org/sapphire/8/repository
 
 ### Recommended: ###
 * Additional Eclipse IDE plugins 
@@ -135,6 +125,7 @@ The following is the recommended development environment for the project.
 * Internet access
 
 <a name="gettingsource"/>
+
 ## Get the source code ##
 There are a number of options for obtaining the source code for `EarthSci RCP`. Each has it's own pros and cons, and the best method for developers depends on their intentions and experience using Git.
 
@@ -146,7 +137,7 @@ This option is probably the simplest and is suitable for developers interested i
 
 To download the source code:
 
-1. Navigate to https://github.com/ga-m3dv/ga-earthsci-rcp
+1. Navigate to https://github.com/GeoscienceAustralia/earthsci
 2. Click "Downloads"
 3. Select the format you would like to download the source code in (zip, tarball etc.)
 4. Extract the downloaded source code to a location of your choice
@@ -159,7 +150,7 @@ To clone the repository locally:
 
 1. Ensure you have Git setup appropriately (see [this page](http://help.github.com/set-up-git-redirect) if you need help setting up Git)
 2. From a command line, cd to the directory you wish to clone the repository to
-3. Run the following command: `>> git clone https://github.com/ga-m3dv/ga-earthsci-rcp.git`
+3. Run the following command: `>> git clone https://github.com/GeoscienceAustralia/earthsci.git`
 
 You should now have a fully functioning local clone of the `EarthSci RCP` project. 
 
@@ -169,12 +160,13 @@ You should now have a fully functioning local clone of the `EarthSci RCP` projec
 
 This is the preferred option for developers who wish to contribute to the ongoing development of the `GA EarchSci RCP` project. This method is fully supported by Github, making it relatively simple.
 
-To fork the repository follow the instructions [here](http://help.github.com/fork-a-repo/). The URL of the project repository is `https://github.com/ga-m3dv/ga-worldwind-rcp`
+To fork the repository follow the instructions [here](http://help.github.com/fork-a-repo/). The URL of the project repository is `https://github.com/GeoscienceAustralia/earthsci`
 
 <a name="setupeclipse"/>
+
 ## Setting up in Eclipse ##
 
-The source code for `ga-earthsci-rcp` is organised into a collection of Eclipse projects that can be easily imported. Eclipse can be downloaded [here](http://www.eclipse.org). Once you have obtained a copy of the source code, the following approaches can be used to setup the project within Eclipse.
+The source code for `earthsci` is organised into a collection of Eclipse projects that can be easily imported. Eclipse can be downloaded [here](http://www.eclipse.org). Once you have obtained a copy of the source code, the following approaches can be used to setup the project within Eclipse.
 
 ### Using Eclipse without Git integration ###
 This option is appropriate if you downloaded the source code as a zip archive or similar, or if you prefer to interact with Git through a command line or external client etc.
@@ -182,7 +174,7 @@ This option is appropriate if you downloaded the source code as a zip archive or
 1. Within Eclipse, goto `File -> Import...`
 2. Select "Import existing projects into workspace"
 3. Click "Next"
-4. Choose the `ga-worldwind-rcp` directory as the root folder
+4. Choose the `earthsci` directory as the root folder
 5. Select all of the projects
 6. Click "Finish"
 7. Repeat the above for each of the folders `plugins/`, `externals/`, `features/`.
