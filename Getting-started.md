@@ -205,6 +205,7 @@ Once the projects have been imported into Eclipse there are some optional steps 
     Of course, this is just one of many groupings which may make sense for your development workflows. Feel free to setup your Eclipse workspace in any way that makes sense to you.
 
 <a name="runeclipse"/>
+
 ## Running from Eclipse ##
 The easiest way to run the application from within Eclipse is as a product, using the `au.gov.ga.earthsci.product` feature. Ensure you have the Plugin Developer Extensions (PDE) plugin installed.
 
@@ -224,6 +225,7 @@ If this still doesn't work, try manually selecting plugins to include.
 See this FAQ section for more information: [[Developer-FAQ#running-the-project]].
 
 <a name="buildmaven"/>
+
 ## Building from Maven ##
 The `EarthSci RCP` project has been configured to use the [Apache Maven](http://apache.maven.org) build management system. It uses the [Eclipse Tycho plugin](http://www.eclipse.org/tycho/) to use Eclipse and OSGi metadata during a Maven build. This allows you to build the plugins, features and products outside the Eclipse IDE, which is useful for CI builds etc.
 
