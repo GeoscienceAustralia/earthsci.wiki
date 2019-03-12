@@ -120,7 +120,6 @@ Sapphire|http://download.eclipse.org/sapphire/8/repository
 
 ### Recommended: ###
 * Additional Eclipse IDE plugins 
-    * Eclipse EGit (http://www.eclipse.org/egit/download/)
     * m2e (Maven integration for Eclipse)
 * Internet access
 
@@ -168,28 +167,19 @@ To fork the repository follow the instructions [here](http://help.github.com/for
 
 The source code for `earthsci` is organised into a collection of Eclipse projects that can be easily imported. Eclipse can be downloaded [here](http://www.eclipse.org). Once you have obtained a copy of the source code, the following approaches can be used to setup the project within Eclipse.
 
-### Using Eclipse without Git integration ###
+### Using Eclipse ###
 This option is appropriate if you downloaded the source code as a zip archive or similar, or if you prefer to interact with Git through a command line or external client etc.
 
 1. Within Eclipse, goto `File -> Import...`
-2. Select "Import existing projects into workspace"
-3. Click "Next"
-4. Choose the `earthsci` directory as the root folder
-5. Select all of the projects
-6. Click "Finish"
-7. Repeat the above for each of the folders `plugins/`, `externals/`, `features/`.
+2. Expand "General" folder
+3. Select "Existing projects into Workspace"
+4. Click "Next"
+5. Choose the `earthsci` directory as the root folder
+6. Select all of the projects
+7. Click "Finish"
+8. Repeat the above for each of the folders `plugins/`, `externals/`, `features/`.
 
 This should import all of the projects into Eclipse and make them available via the package explorer etc.
-
-### Using Eclipse with Git integration (EGit) ###
-This option makes use of the EGit addon for Eclipse that provides tight integration with Git within the Eclipse environment. 
-
-1. Install EGit (if not already installed). EGit is available through the Eclipse marketplace or [here](http://www.eclipse.org/egit/).
-2. Within Eclipse, goto `Window -> Preferences -> Team -> Git -> Projects`
-3. Ensure that "Auto share projects located in a Git repository" is selected
-4. Import the `ga-earthsci-rcp` projects into Eclipse following the steps described above
-
-You should now be able to interact with the Git repository (commit, merge, pull etc.) from within the Eclipse environment.
 
 ### Additional steps (Optional) ###
 Once the projects have been imported into Eclipse there are some optional steps you can perform.
