@@ -12,7 +12,7 @@ Contents:
 ### java.lang.OutOfMemoryError during Maven/tycho build
 Sometimes the Tycho reactor build runs out of heap space during the build. This can usually be fixed by increasing the maximum heap size used by the JVM during a maven build.
 ```
->> set MAVEN_OPTS=-Xmx1024m
+>> set MAVEN_OPTS=-Xmx2048m
 >> mvn clean install
 ```
 If you are launching maven as an external tool within Eclipse, the MAVEN_OPTS variable can be set on the "Environment" tab of the run configuration.
