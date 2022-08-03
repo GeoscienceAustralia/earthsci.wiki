@@ -10,8 +10,6 @@ This page provides a brief overview of the project, its structure, and how to ob
 - [Running from Eclipse](#runeclipse)
 - [Building from Maven](#buildmaven)
 
-<a name="overview"/>
-
 ## Overview ##
 
 The `EarthSci RCP` project is a Java based platform built on [Eclipse e4 / RCP](http://www.eclipse.org/e4/). It's primary purpose is for the visualisation of earth science data, and it makes extensive use of the [NASA World Wind Java SDK](http://worldwind.arc.nasa.gov/java/) to provide a 3D virtual globe visualisation environment.
@@ -30,8 +28,6 @@ The e4/RCP platform was chosen because it provides a number of desired features 
 
 For developers unfamiliar with Eclipse development, take a look at the excellent tutorials maintained by Lars Vogel at [Vogella.com](http://www.vogella.com/eclipse.html).
 
-<a name="structure"/>
-
 ## Project structure ##
 The overall project structure is as follows:
 
@@ -42,8 +38,6 @@ The overall project structure is as follows:
     |- features\			Contains all feature projects developed as part of the platform. This includes product features.
     |- webstart\			Contains a utility project used to generate webstart JNLP definitions for
     |- verifier\			Contains a utility project that checks the configuration of plugins and features and fails the build if it detects mis-configured projects etc. 
-
-<a name="pluginsFeatures"/>
 
 ### Plugins and Features ###
 
@@ -95,8 +89,6 @@ au.gov.ga.earthsci.feature|The core feature of the EarthSci platform
 au.gov.ga.earthsci.product|The product feature of the EarthSci platform
 org.eclipse.rcp.minimal|A cut-down Eclipse RCP feature that removes unneeded plugins
 
-<a name="devenv"/>
-
 ## Development Environment ##
 The following is the recommended development environment for the project.
 
@@ -122,8 +114,6 @@ Sapphire|http://download.eclipse.org/sapphire/8/repository
 * Additional Eclipse IDE plugins 
     * m2e (Maven integration for Eclipse)
 * Internet access
-
-<a name="gettingsource"/>
 
 ## Get the source code ##
 There are a number of options for obtaining the source code for `EarthSci RCP`. Each has it's own pros and cons, and the best method for developers depends on their intentions and experience using Git.
@@ -153,15 +143,13 @@ To clone the repository locally:
 
 You should now have a fully functioning local clone of the `EarthSci RCP` project. 
 
-*Note*: This method will create a read-only repository. You will be unable to push changes back into the remote repository on Github. However, you can create manual patches using `git format-patch` or similar that can be submitted (although pull requests via Github forks are preferred - see below).
+**Note:** This method will create a read-only repository. You will be unable to push changes back into the remote repository on Github. However, you can create manual patches using `git format-patch` or similar that can be submitted (although pull requests via Github forks are preferred - see below).
 
 ### Option 3: Fork the Git repository on github ###
 
 This is the preferred option for developers who wish to contribute to the ongoing development of the `GA EarchSci RCP` project. This method is fully supported by Github, making it relatively simple.
 
 To fork the repository follow the instructions [here](http://help.github.com/fork-a-repo/). The URL of the project repository is `https://github.com/GeoscienceAustralia/earthsci`
-
-<a name="setupeclipse"/>
 
 ## Setting up in Eclipse ##
 
@@ -194,8 +182,6 @@ Once the projects have been imported into Eclipse there are some optional steps 
     
     Of course, this is just one of many groupings which may make sense for your development workflows. Feel free to setup your Eclipse workspace in any way that makes sense to you.
 
-<a name="runeclipse"/>
-
 ## Running from Eclipse ##
 The easiest way to run the application from within Eclipse is as a product, using the `au.gov.ga.earthsci.product` feature. Ensure you have the Plugin Developer Extensions (PDE) plugin installed.
 
@@ -214,19 +200,17 @@ If this still doesn't work, try manually selecting plugins to include.
 
 See this FAQ section for more information: [[Developer-FAQ#running-the-project]].
 
-<a name="buildmaven"/>
-
 ## Building from Maven ##
 The `EarthSci RCP` project has been configured to use the [Apache Maven](http://apache.maven.org) build management system. It uses the [Eclipse Tycho plugin](http://www.eclipse.org/tycho/) to use Eclipse and OSGi metadata during a Maven build. This allows you to build the plugins, features and products outside the Eclipse IDE, which is useful for CI builds etc.
 
 ### Building the full product ###
 To build the entire product suite, simply navigate to the root folder and run:
 
-`>> mvn clean install` 
+`>> set MAVEN_OPTS=-Xmx2048m && mvn clean install` 
 
-This will trigger a full build of every plugin and feature, and will create deployable products for each target environment. These artifacts will be installed into your local maven repository.
+This will trigger a full build of every plugin and feature, and will create deployable products for each target environment. These artefacts will be installed into your local maven repository.
 
-*Note*: It is recommended that a full build be conducted regularly to ensure that (a) the project still builds, and (b) that your local maven repository is regularly updated with changes. Always perform a full build before deploying a version of the application to production.
+**Note:** It is recommended that a full build be conducted regularly to ensure that (a) the project still builds, and (b) that your local maven repository is regularly updated with changes. Always perform a full build before deploying a version of the application to production.
 
 ### Building individual features / plugins ###
 
@@ -238,4 +222,37 @@ Each project can be built individually using
 
 (or similar) from within the project folder. 
 
-*Note*: Building individual projects may not pick up changes to other plugins etc. if they have not been installed into your local Maven repo. It is recommended that full builds be conducted regularly (see above).
+**Note:** Building individual projects may not pick up changes to other plugins etc. if they have not been installed into your local Maven repo. It is recommended that full builds be conducted regularly (see above).
+
+### Building an executable package
+
+Run the `build.bat` file, or run:
+
+`>> set MAVEN_OPTS=-Xmx2048m -XX:MaxPermSize=256m && mvn package -Dtycho.localArtifacts=ignore` 
+
+### Building the web start version
+
+Before starting the build, we need to adjust the `Codebase` variable in the following 2 files:
+- `plugins\au.gov.ga.earthsci.application\META-INF\MANIFEST.MF`
+- `webstart\webstart.jnlp.template`
+
+Update this to be the URL you are going to have your web start application deployed to.
+
+Ensure JAVA_HOME is pointing at Java 8. It has been tested successfully with jdk1.8.0_45 and jdk1.8.0_131 but it might work with other builds as well.
+
+To build the web start package, run:
+
+`build-webstart.bat <keystore_file> <keystore_alias> <keystore_password> <key_password>`
+
+This will run the above process and also sign the jar files and generate the webstart.jnlp for deployment to your web hosting. 
+
+The `build-webstart.bat` requires that the following arguments be provided for the jar files to be signed with your certificate, otherwise the jars will be signed with a self-signed certificate (okay for testing).
+
+#### Hosting web start in S3
+
+If you want to host your web start build in AWS S3, once the build is complete, go to the terminal and navigate to ${PROJECT_HOME}\webstart\target\webstart.
+From there execute the following two commands:
+```
+aws s3 cp webstart.jnlp s3://your-bucket-name/
+aws s3 sync signed/ s3://your-bucket-name/signed/ --delete
+```
